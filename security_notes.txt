@@ -1,0 +1,7 @@
+SECURE LOGIN SYSTEM - IMPLEMENTATION NOTES
+---------------------------------------------
+- Password Security : Salted PBKDF2-HMAC-SHA256 hashing with constant-time verification.
+- SQL Injection     : Parameterized SQLite queries (?) used across all database operations.
+- Input Validation  : Username format/length checks and minimum password length validation.
+- Session & Logout  : Random session tokens with HttpOnly cookie and server-side logout invalidation.
+- Optional 2FA      : Toggleable 6-digit one-time verification code flow during login.
